@@ -1,0 +1,98 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #244B75;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+/* Home Section */
+.home {
+    background-color: #EAF2F8;
+    padding: 80px 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.home h1 {
+    color: #244B75;
+    margin-bottom: 20px;
+}
+
+.home h3 {
+    color: #477BAF;
+}
+
+.home p {
+    margin: 20px;
+}
+
+/* Common Sections */
+.section {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.section h1,
+.section h2 {
+    color: #244B75;
+    margin-bottom: 20px;
+}
+
+/* Cards */
+.card {
+    margin-bottom: 20px;
+    border: 1px solid #cccccc;
+}
+
+.card h5 {
+    color: #244B75;
+}
+
+/* Registration and Contact Forms */
+.form-box {
+    background-color: #EAF2F8;
+    padding: 30px;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 8px;
+}
+
+/* About Section */
+.about-box {
+    background-color: #EAF2F8;
+    padding: 40px;
+    border-radius: 8px;
+}
+
+.about-box h1,
+.about-box h3 {
+    color: #244B75;
+}
+
+.about-box li {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #244B75;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px;
+}
